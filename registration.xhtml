@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="id" xml:lang="id">
+<head>
+    <title>Pendaftaran - UAJY Technology Workshop 2026</title>
+    <meta http-equiv="Content-Type" content="application/xhtml+xml; charset=UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" type="text/css" href="css/style.css" />
+    <script type="text/javascript" src="js/jquery.min.js"></script>
+    <script type="text/javascript" src="js/script.js"></script>
+</head>
+<body>
+    <div class="container narrow">
+        <div class="top-nav">
+            <a href="index.xhtml">← Beranda</a>
+            <a href="schedule.xhtml">Jadwal</a>
+        </div>
+
+        <div class="page-heading">
+            <p class="eyebrow">REGISTRATION</p>
+            <h1>Form Pendaftaran Peserta</h1>
+            <p>Isi data dengan benar. Semua field wajib diisi.</p>
+        </div>
+
+        <div id="form-message" class="form-message" style="display:none;"></div>
+
+        <form id="registration-form" action="php/process_registration.php" method="post" class="registration-form">
+            <fieldset>
+                <legend>Data Peserta</legend>
+
+                <div class="form-group">
+                    <label for="full_name">Nama Lengkap</label>
+                    <input type="text" id="full_name" name="full_name" maxlength="100" />
+                    <small class="error" id="full_name-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="student_id">NPM</label>
+                    <input type="text" id="student_id" name="student_id" maxlength="20" />
+                    <small class="error" id="student_id-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="text" id="email" name="email" maxlength="100" />
+                    <small class="error" id="email-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Nomor HP</label>
+                    <input type="text" id="phone" name="phone" maxlength="20" />
+                    <small class="error" id="phone-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="study_program">Program Studi</label>
+                    <select id="study_program" name="study_program">
+                        <option value="">-- Pilih Program Studi --</option>
+                        <option value="Informatika">Informatika</option>
+                        <option value="Sistem Informasi">Sistem Informasi</option>
+                        <option value="Teknik Industri">Teknik Industri</option>
+                    </select>
+                    <small class="error" id="study_program-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="session">Pilihan Sesi</label>
+                    <select id="session" name="session">
+                        <option value="">-- Pilih Sesi --</option>
+                        <option value="Web Development">Web Development</option>
+                        <option value="UI/UX Design">UI/UX Design</option>
+                        <option value="Introduction to AI">Introduction to AI</option>
+                    </select>
+                    <small class="error" id="session-error"></small>
+                </div>
+
+                <div class="form-check">
+                    <input type="checkbox" id="agreement" name="agreement" value="yes" />
+                    <label for="agreement">Saya menyatakan bahwa data yang saya isi sudah benar.</label>
+                </div>
+                <small class="error" id="agreement-error"></small>
+
+                <div class="form-actions">
+                    <button type="submit" class="button">Kirim Pendaftaran</button>
+                    <button type="reset" class="button secondary" id="reset-button">Reset</button>
+                </div>
+            </fieldset>
+        </form>
+
+    </div>
+</body>
+</html>
